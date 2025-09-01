@@ -37,8 +37,8 @@ mini-project/
 ## 🚀 How to Run Locally
 
 1. **Clone the repository**
-   git clone https://github.com/SHYAMESH-KOMATLA/Ecommerce_Website.git
-   cd Ecommerce_Website
+   git clone https://github.com/Ayeshak2005/ecommerce-devops-pipeline.git
+   cd ecommerce-devops-pipeline
 2. **Install Node.js dependencies**
 npm install
 3. **Set up MySQL database**
@@ -63,8 +63,8 @@ Or access via backend server at: http://localhost:3000
 > Optional admin panel
 ## 📬 Contact
 If you'd like to know more about this project or collaborate:
-GitHub: @SHYAMESH-KOMATLA
-Email: shyameshkomatla@example.com
+GitHub: @Ayeshak2005
+Email: 2005ayesha.k@gmail.com
 # Project Images
 **Homepage**
 ![Image 1](readme_images/image0.png)
